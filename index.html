@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySync Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>📚 StudySync Dashboard</h1>
+        <button onclick="toggleTheme()">
+🌙 Dark Mode
+</button>
+
+        <!-- Stats -->
+        <div class="stats">
+            <div class="card">
+                <h2 id="totalTasks">0</h2>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="card">
+                <h2 id="completedTasks">0</h2>
+                <p>Completed</p>
+            </div>
+
+            <div class="card">
+                <h2 id="pendingTasks">0</h2>
+                <p>Pending</p>
+            </div>
+        
+        <div class="card">
+<h2 id="streak">0</h2>
+<p>Study Streak</p>
+</div>
+</div>
+        <div class="progress-container">
+    <div id="progressBar"></div>
+</div>
+
+<p id="progressText">0% Completed</p>
+
+        <!-- Task Section -->
+        <div class="section">
+            <h2>Task Manager</h2>
+            <input
+            type="text"
+            id="searchTask"
+            placeholder="🔍 Search Task..."
+            onkeyup="searchTasks()">
+
+            <input type="text" id="taskInput" placeholder="Enter Task">
+            <input type="date" id="dueDate">
+            <select id="priority">
+                <option>High</option>
+                <option>Medium</option>
+                <option>Low</option>
+            </select>
+
+            <button onclick="addTask()">Add Task</button>
+
+            <ul id="taskList"></ul>
+        </div>
+
+        <!-- Notes Section -->
+        <div class="section">
+            <h2>Notes</h2>
+
+            <textarea id="noteInput" placeholder="Write notes here..."></textarea>
+
+            <button onclick="saveNote()">Save Note</button>
+
+            <div id="savedNote"></div>
+        </div>
+
+        <!-- Pomodoro -->
+        <div class="section">
+            <h2>Pomodoro Timer</h2>
+
+            <h1 id="timer">25:00</h1>
+
+            <button onclick="startTimer()">Start</button>
+            <button onclick="resetTimer()">Reset</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
